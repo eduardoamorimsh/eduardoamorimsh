@@ -10,21 +10,9 @@
 
 ---
 
-### 💻 `whoami`
+-- Sobre mim --
 
-```bash
-eduardo@kali:~$ whoami
-eduardo_amorim
-
-eduardo@kali:~$ cat perfil.txt
-Técnico em Informática e estudante de ADS no IFPA.
-Atuo com Cibersegurança e desenvolvimento.
-Interesse em segurança de redes, automação com Python
-e aplicação de Machine Learning na defesa digital.
-
-eduardo@kali:~$ ls areas/
-ciberseguranca/   desenvolvimento/
-```
+Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas no IFPA. Atuo com cibersegurança e desenvolvimento, com interesse em segurança de redes e automação com Python.
 
 ---
 
@@ -37,7 +25,7 @@ ciberseguranca/   desenvolvimento/
 - 🐍 Automação e scripts de segurança em **Python**
 - 🤖 **Machine Learning** aplicado à detecção de ameaças e anomalias
 
-### 🧑‍💻 Desenvolvimento
+### 💻 Desenvolvimento
 
 `html` · `typescript` · `css`
 
@@ -69,15 +57,8 @@ ciberseguranca/   desenvolvimento/
 
 ### 🎓 Formação
 
-```text
-[✔] Técnico em Informática ........................ IFPA
-[▶] Análise e Desenvolvimento de Sistemas (cursando)  IFPA
-```
-
-| Instituição | Curso | Status |
-|-------------|-------|--------|
-| **Instituto Federal do Pará (IFPA)** | Técnico em Informática | ✅ Concluído |
-| **Instituto Federal do Pará (IFPA)** | Tecnologia em Análise e Desenvolvimento de Sistemas | 📚 Cursando |
+ **Instituto Federal do Pará** - Técnico em Informática
+ **Instituto Federal do Pará** - Tecnologia em Análise e Desenvolvimento de Sistemas
 
 ---
 
@@ -97,7 +78,7 @@ ciberseguranca/   desenvolvimento/
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu@email.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardoamorim1@proton.me)
 
 <sub>⚠️ Todo conteúdo de segurança aqui é voltado a estudo e uso ético.</sub>
 
