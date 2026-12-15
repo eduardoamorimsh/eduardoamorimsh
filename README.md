@@ -1,11 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:0a3d1f&height=220&section=header&text=Eduardo%20Amorim&fontColor=00ff88&fontSize=48&fontAlignY=40&desc=Ciberseguran%C3%A7a%20%7C%20Desenvolvimento&descColor=ffffff&descAlignY=62&descSize=18" width="100%" alt="Banner" />
+<p align="center">
+  <img src="terminal-banner.svg" width="100%" alt="Terminal: Eduardo Amorim - Cibersegurança | Desenvolvimento" />
+</p>
 
 <div align="center">
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-00ff88?style=for-the-badge&logo=scikitlearn&logoColor=black)
+<img src="https://skillicons.dev/icons?i=kali,py,ts,sklearn&theme=dark&perline=4" alt="Kali Linux, Python, TypeScript, Machine Learning" />
 
 </div>
 
@@ -75,9 +74,10 @@ ciberseguranca/   desenvolvimento/
 [▶] Análise e Desenvolvimento de Sistemas (cursando)  IFPA
 ```
 
-
-**Instituto Federal do Pará ** - Técnico em Informática
-**Instituto Federal do Pará ** - Tecnologia em Análise e Desenvolvimento de Sistemas
+| Instituição | Curso | Status |
+|-------------|-------|--------|
+| **Instituto Federal do Pará (IFPA)** | Técnico em Informática | ✅ Concluído |
+| **Instituto Federal do Pará (IFPA)** | Tecnologia em Análise e Desenvolvimento de Sistemas | 📚 Cursando |
 
 ---
 
