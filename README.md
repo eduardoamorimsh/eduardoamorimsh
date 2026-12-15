@@ -10,13 +10,13 @@
 
 ---
 
--- Sobre mim --
+### 👨‍💻 Sobre mim
 
 Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas no IFPA. Atuo com cibersegurança e desenvolvimento, com interesse em segurança de redes e automação com Python.
 
 ---
 
-### 🛡️ **Cibersegurança**
+### 🛡️ Cibersegurança
 
 `kali` · `redes de computadores` · `python` · `machine learning`
 
@@ -25,7 +25,7 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 - 🐍 Automação e scripts de segurança em **Python**
 - 🤖 **Machine Learning** aplicado à detecção de ameaças e anomalias
 
-### 💻 **Desenvolvimento**
+### 🧑‍💻 Desenvolvimento
 
 `html` · `typescript` · `css`
 
@@ -34,7 +34,7 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 ---
 
-### **Ferramentas e tecnologias**
+### 🧰 Ferramentas e tecnologias
 
 <table align="center">
   <tr>
@@ -55,20 +55,38 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 ---
 
-### 🎓 **Formação**
+### 🎓 Formação
 
-  **Instituto Federal do Pará** - Técnico em Informática
-  
-  **Instituto Federal do Pará** - Tecnologia em Análise e Desenvolvimento de Sistemas
+```text
+[✔] Técnico em Informática ........................ IFPA
+[▶] Análise e Desenvolvimento de Sistemas (cursando)  IFPA
+```
+
+| Instituição | Curso | Status |
+|-------------|-------|--------|
+| **Instituto Federal do Pará (IFPA)** | Técnico em Informática | ✅ Concluído |
+| **Instituto Federal do Pará (IFPA)** | Tecnologia em Análise e Desenvolvimento de Sistemas | 📚 Cursando |
 
 ---
 
-### 📫 **Contato**
+### 📈 Atividade no GitHub
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=0d1117)](https://www.linkedin.com/in/eduardoamorim319/)
-[![Proton Mail](https://img.shields.io/badge/Proton_Mail-0d1117?style=flat-square&logo=protonmail&logoColor=6D4AFF&labelColor=0d1117)](mailto:eduardoamorim1@proton.me)
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=gotham&hide_border=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=gotham&hide_border=true" />
+
+</div>
+
+---
+
+### 📫 Contato
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/eduardoamorim319/"><img src="btn-linkedin.svg" width="52" alt="LinkedIn" /></a>
+&nbsp;
+<a href="mailto:eduardoamorim1@proton.me"><img src="btn-proton.svg" width="52" alt="Proton Mail" /></a>
 
 <sub>⚠️ Todo conteúdo de segurança aqui é voltado a estudo e uso ético.</sub>
 
