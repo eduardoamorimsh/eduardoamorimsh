@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=kali,py,ts,sklearn&theme=dark&perline=4" alt="Kali Linux, Python, TypeScript, Machine Learning" />
+<img src="https://skillicons.dev/icons?i=kali,py,ts,html,css&theme=dark&perline=5" alt="Kali Linux, Python, TypeScript, HTML, CSS" />
 
 </div>
 
