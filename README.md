@@ -78,7 +78,7 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/eduardoamorim319/))
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardoamorim1@proton.me)
 
 <sub>⚠️ Todo conteúdo de segurança aqui é voltado a estudo e uso ético.</sub>
