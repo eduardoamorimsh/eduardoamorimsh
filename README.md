@@ -16,7 +16,7 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 ---
 
-### 🛡️ **Cibersegurança**
+### **Cibersegurança**
 
 `kali` · `redes de computadores` · `python` · `machine learning`
 
@@ -25,7 +25,7 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 - 🐍 Automação e scripts de segurança em **Python**
 - 🤖 **Machine Learning** aplicado à detecção de ameaças e anomalias
 
-### 🧑‍💻 Desenvolvimento
+###  **Desenvolvimento**
 
 `html` · `typescript` · `css`
 
@@ -34,7 +34,7 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 ---
 
-### 🧰 **Ferramentas e tecnologias**
+### **Ferramentas e tecnologias**
 
 <table align="center">
   <tr>
@@ -55,7 +55,7 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 ---
 
-### 🎓 **Formação**
+### **Formação**
 
 **Instituto Federal do Pará** - Técnico em Informática 
 
@@ -63,7 +63,7 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 ---
 
-### 📫 **Contato**
+### **Contato**
 
 <div align="center">
 
