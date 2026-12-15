@@ -10,13 +10,13 @@
 
 ---
 
-### 👨‍💻 Sobre mim
+### **Sobre mim**
 
 Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas no IFPA. Atuo com cibersegurança e desenvolvimento, com interesse em segurança de redes e automação com Python.
 
 ---
 
-### 🛡️ Cibersegurança
+### 🛡️ **Cibersegurança**
 
 `kali` · `redes de computadores` · `python` · `machine learning`
 
@@ -34,7 +34,7 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 ---
 
-### 🧰 Ferramentas e tecnologias
+### 🧰 **Ferramentas e tecnologias**
 
 <table align="center">
   <tr>
@@ -55,32 +55,15 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 ---
 
-### 🎓 Formação
+### 🎓 **Formação**
 
-```text
-[✔] Técnico em Informática ........................ IFPA
-[▶] Análise e Desenvolvimento de Sistemas (cursando)  IFPA
-```
+**Instituto Federal do Pará** - Técnico em Informática 
 
-| Instituição | Curso | Status |
-|-------------|-------|--------|
-| **Instituto Federal do Pará (IFPA)** | Técnico em Informática | ✅ Concluído |
-| **Instituto Federal do Pará (IFPA)** | Tecnologia em Análise e Desenvolvimento de Sistemas | 📚 Cursando |
+**Instituto Federal do Pará** - Tecnologia em Análise e Desenvolvimento de Sistemas
 
 ---
 
-### 📈 Atividade no GitHub
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=gotham&hide_border=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=gotham&hide_border=true" />
-
-</div>
-
----
-
-### 📫 Contato
+### 📫 **Contato**
 
 <div align="center">
 
