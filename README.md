@@ -57,8 +57,9 @@ Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas n
 
 ### 🎓 Formação
 
- **Instituto Federal do Pará** - Técnico em Informática
- **Instituto Federal do Pará** - Tecnologia em Análise e Desenvolvimento de Sistemas
+  **Instituto Federal do Pará** - Técnico em Informática
+  
+  **Instituto Federal do Pará** - Tecnologia em Análise e Desenvolvimento de Sistemas
 
 ---
 
